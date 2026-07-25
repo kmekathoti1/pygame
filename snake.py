@@ -26,7 +26,8 @@ print('one',(snake_x,snake_y,SNAKE_SIZE,SNAKE_SIZE))
 apple=pygame.draw.rect(screen,"red",(apple_x,apple_y,APPLE_SIZE,APPLE_SIZE))
 
 # frames per second
-FPS=15 #Limits the game to 20 frames per second (FPS).
+FPS=15
+ #Limits the game to 20 frames per second (FPS).
 # The game loop runs at most 20 times every second.
 
 # score
